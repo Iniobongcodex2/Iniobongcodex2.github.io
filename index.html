@@ -4,7 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Iniobong Eyibio - Independent Software Developer specializing in Python, Django, FastAPI, React and JavaScript.">
+
+  <meta name="description" content="Iniobong Eyibio - Independent Software Developer specializing in Python, Django, FastAPI, React, JavaScript, backend development and web applications.">
+
+  <meta name="author" content="Iniobong Eyibio">
+
+  <meta name="theme-color" content="#0A1E3D">
+
   <title>Iniobong Eyibio | Software Developer</title>
 
   <style>
@@ -26,6 +32,7 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 85px;
     }
 
     body {
@@ -45,12 +52,15 @@
       margin: auto;
     }
 
+    /* NAVIGATION */
+
     header {
       position: sticky;
       top: 0;
       z-index: 10;
       background: rgba(10, 30, 61, .96);
       border-bottom: 1px solid rgba(201, 168, 76, .25);
+      backdrop-filter: blur(10px);
     }
 
     nav {
@@ -74,14 +84,20 @@
       flex-wrap: wrap;
     }
 
-    nav a:hover,
-    .project a:hover {
+    nav a:hover {
       color: var(--gold);
     }
 
+    /* HERO */
+
     .hero {
       padding: 115px 0 100px;
-      background: linear-gradient(130deg, #0A1E3D, #102f57 70%, #071629);
+      background: linear-gradient(
+        130deg,
+        #0A1E3D,
+        #102f57 70%,
+        #071629
+      );
     }
 
     .eyebrow {
@@ -122,6 +138,12 @@
       font-weight: bold;
       background: var(--gold);
       color: var(--navy);
+      transition: .25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: .9;
     }
 
     .btn.secondary {
@@ -129,6 +151,8 @@
       border: 1px solid var(--gold);
       color: var(--gold);
     }
+
+    /* GENERAL SECTIONS */
 
     section {
       padding: 75px 0;
@@ -148,10 +172,14 @@
       margin-bottom: 32px;
     }
 
+    /* ABOUT */
+
     .about {
       max-width: 800px;
       color: var(--muted);
     }
+
+    /* SKILLS */
 
     .skills {
       display: flex;
@@ -168,9 +196,14 @@
       color: #e8edf5;
     }
 
+    /* PROJECTS */
+
     .projects {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(
+        auto-fit,
+        minmax(260px, 1fr)
+      );
       gap: 22px;
     }
 
@@ -182,6 +215,12 @@
       display: flex;
       flex-direction: column;
       min-height: 255px;
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
     }
 
     .project h3 {
@@ -202,6 +241,12 @@
       font-weight: bold;
     }
 
+    .project a:hover {
+      text-decoration: underline;
+    }
+
+    /* CONTACT */
+
     .contact {
       background: var(--navy);
       text-align: center;
@@ -209,8 +254,31 @@
 
     .contact p {
       color: var(--muted);
-      margin: 12px 0 25px;
+      margin: 12px 0;
     }
+
+    .contact-details {
+      margin: 25px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-details a {
+      color: var(--gold);
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-details a:hover {
+      text-decoration: underline;
+    }
+
+    .contact .buttons {
+      justify-content: center;
+    }
+
+    /* FOOTER */
 
     footer {
       padding: 25px;
@@ -218,6 +286,8 @@
       color: var(--muted);
       font-size: 14px;
     }
+
+    /* MOBILE RESPONSIVENESS */
 
     @media (max-width: 600px) {
       nav {
@@ -233,228 +303,370 @@
       .hero {
         padding: 75px 0;
       }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .section-title {
+        font-size: 28px;
+      }
+
+      .projects {
+        grid-template-columns: 1fr;
+      }
+
+      .buttons .btn {
+        text-align: center;
+      }
     }
   </style>
 </head>
 
 <body>
 
-<header>
-  <div class="container">
-    <nav>
-      <a class="logo" href="#">IE.</a>
+  <!-- NAVIGATION -->
 
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-  <!-- HERO SECTION -->
-  <section class="hero">
+  <header>
     <div class="container">
-      <div class="eyebrow">Independent Software Developer</div>
+      <nav>
+        <a class="logo" href="#">IE.</a>
 
-      <h1>
-        Building the future.<br>
-        Engineering <span>solutions.</span>
-      </h1>
-
-      <p>
-        I'm Iniobong Eyibio, a software developer focused on building
-        practical web applications, backend systems, REST APIs and
-        technology solutions that solve real-world problems.
-      </p>
-
-      <div class="buttons">
-        <a class="btn" href="#projects">Explore My Projects</a>
-        <a class="btn secondary" href="#contact">Contact Me</a>
-      </div>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <!-- ABOUT SECTION -->
-  <section id="about">
-    <div class="container">
-      <h2 class="section-title">About <span>Me</span></h2>
+  <main>
 
-      <p class="about">
-        I develop software solutions across backend and frontend
-        technologies. My project experience includes business
-        applications, HSE risk management, educational platforms,
-        communication tools and interactive applications.
-        I enjoy learning, solving technical challenges and turning
-        ideas into working software.
-      </p>
-    </div>
-  </section>
+    <!-- HERO SECTION -->
 
-  <!-- SKILLS SECTION -->
-  <section id="skills">
-    <div class="container">
-      <h2 class="section-title">Technical <span>Skills</span></h2>
+    <section class="hero">
+      <div class="container">
 
-      <p class="section-intro">
-        Technologies and tools I work with.
-      </p>
+        <div class="eyebrow">
+          Independent Software Developer
+        </div>
 
-      <div class="skills">
-        <span class="skill">Python</span>
-        <span class="skill">JavaScript</span>
-        <span class="skill">React</span>
-        <span class="skill">Django</span>
-        <span class="skill">Django REST Framework</span>
-        <span class="skill">FastAPI</span>
-        <span class="skill">HTML5</span>
-        <span class="skill">CSS3</span>
-        <span class="skill">SQLite</span>
-        <span class="skill">REST APIs</span>
-        <span class="skill">JWT Authentication</span>
-        <span class="skill">Git & GitHub</span>
-      </div>
-    </div>
-  </section>
+        <h1>
+          Building the future.<br>
+          Engineering <span>solutions.</span>
+        </h1>
 
-  <!-- PROJECTS SECTION -->
-  <section id="projects">
-    <div class="container">
-      <h2 class="section-title">Featured <span>Projects</span></h2>
+        <p>
+          I'm Iniobong Eyibio, a software developer focused on
+          building practical web applications, backend systems,
+          REST APIs and technology solutions that solve
+          real-world problems.
+        </p>
 
-      <p class="section-intro">
-        A selection of software projects and applications.
-      </p>
-
-      <div class="projects">
-
-        <article class="project">
-          <h3>ALPHA HSE Risk</h3>
-          <p>
-            Mobile web application for workplace HSE risk assessment
-            and safety management.
-          </p>
-          <a href="https://github.com/Iniobongcodex2/alpha-hse-risk-web"
-             target="_blank" rel="noopener">
-            View on GitHub →
+        <div class="buttons">
+          <a class="btn" href="#projects">
+            Explore My Projects
           </a>
-        </article>
 
-        <article class="project">
-          <h3>RAWABI GATE</h3>
-          <p>
-            Business platform with backend and frontend components
-            for business management and customer support.
-          </p>
-          <a href="https://github.com/Iniobongcodex2/rawabi-backend"
-             target="_blank" rel="noopener">
-            Backend →
+          <a class="btn secondary" href="#contact">
+            Contact Me
           </a>
-          <a href="https://github.com/Iniobongcodex2/rawabi-frontend"
-             target="_blank" rel="noopener">
-            Frontend →
-          </a>
-        </article>
-
-        <article class="project">
-          <h3>ALPHA Cloud Contact Center</h3>
-          <p>
-            Cloud-based business communication concept focused
-            on customer engagement and contact center operations.
-          </p>
-          <a href="https://github.com/Iniobongcodex2/alpha-cloud-contact-center"
-             target="_blank" rel="noopener">
-            View on GitHub →
-          </a>
-        </article>
-
-        <article class="project">
-          <h3>ALPHA Fashion</h3>
-          <p>
-            A fashion-focused software project.
-          </p>
-          <a href="https://github.com/Iniobongcodex2/alpha-fashion"
-             target="_blank" rel="noopener">
-            View on GitHub →
-          </a>
-        </article>
-
-        <article class="project">
-          <h3>ALPHA Quick Challenge</h3>
-          <p>
-            A browser-based brain puzzle game designed to deliver
-            quick and engaging challenges.
-          </p>
-          <a href="https://github.com/Iniobongcodex2/alpha-quick-challenge"
-             target="_blank" rel="noopener">
-            View on GitHub →
-          </a>
-        </article>
-
-        <article class="project">
-          <h3>ALPHA QUEST</h3>
-          <p>
-            An educational adventure game for primary school children,
-            built with Python, FastAPI and JavaScript.
-          </p>
-          <a href="https://github.com/Iniobongcodex2/alpha-quest"
-             target="_blank" rel="noopener">
-            View on GitHub →
-          </a>
-        </article>
-
-        <!-- BEARILLY PROJECT -->
-        <article class="project">
-          <h3>BEARILLY Educational Competition</h3>
-          <p>
-            A collaborative educational competition platform built
-            with Django, Django REST Framework and React. Backend
-            features include student authentication, registration,
-            examinations, results, video submissions, judging and
-            administration.
-          </p>
-          <a href="https://github.com/arinze-001/Bearily-Educational-Competition-Website"
-             target="_blank" rel="noopener">
-            View on GitHub →
-          </a>
-        </article>
+        </div>
 
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT SECTION -->
-  <section id="contact" class="contact">
-    <div class="container">
-      <h2 class="section-title">Let's <span>Connect</span></h2>
+    <!-- ABOUT SECTION -->
 
-      <p>
-        Interested in working together or discussing a software project?
-      </p>
+    <section id="about">
+      <div class="container">
 
-      <div class="buttons" style="justify-content:center">
-        <a class="btn" href="mailto:eyibioprosper71@gmail.com">
-          Email Me
-        </a>
+        <h2 class="section-title">
+          About <span>Me</span>
+        </h2>
 
-        <a class="btn secondary"
-           href="https://github.com/Iniobongcodex2"
-           target="_blank" rel="noopener">
-          GitHub Profile
-        </a>
+        <p class="about">
+          I develop software solutions across backend and
+          frontend technologies. My project experience includes
+          business applications, HSE risk management,
+          educational platforms, communication tools and
+          interactive applications.
+
+          I enjoy learning, solving technical challenges and
+          turning ideas into working software.
+        </p>
+
       </div>
-    </div>
-  </section>
+    </section>
 
-</main>
+    <!-- SKILLS SECTION -->
 
-<footer>
-  © 2026 Iniobong Eyibio. Built with HTML and CSS.
-</footer>
+    <section id="skills">
+      <div class="container">
+
+        <h2 class="section-title">
+          Technical <span>Skills</span>
+        </h2>
+
+        <p class="section-intro">
+          Technologies and tools I work with.
+        </p>
+
+        <div class="skills">
+
+          <span class="skill">Python</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">Django</span>
+          <span class="skill">Django REST Framework</span>
+          <span class="skill">FastAPI</span>
+          <span class="skill">HTML5</span>
+          <span class="skill">CSS3</span>
+          <span class="skill">SQLite</span>
+          <span class="skill">REST APIs</span>
+          <span class="skill">JWT Authentication</span>
+          <span class="skill">Git & GitHub</span>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+
+    <section id="projects">
+      <div class="container">
+
+        <h2 class="section-title">
+          Featured <span>Projects</span>
+        </h2>
+
+        <p class="section-intro">
+          A selection of software projects and applications.
+        </p>
+
+        <div class="projects">
+
+          <!-- ALPHA HSE -->
+
+          <article class="project">
+            <h3>ALPHA HSE Risk</h3>
+
+            <p>
+              Mobile web application for workplace HSE
+              risk assessment and safety management.
+            </p>
+
+            <a
+              href="https://github.com/Iniobongcodex2/alpha-hse-risk-web"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub →
+            </a>
+          </article>
+
+          <!-- RAWABI GATE -->
+
+          <article class="project">
+            <h3>RAWABI GATE</h3>
+
+            <p>
+              Business platform with backend and frontend
+              components for business management and
+              customer support.
+            </p>
+
+            <a
+              href="https://github.com/Iniobongcodex2/rawabi-backend"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Backend →
+            </a>
+
+            <a
+              href="https://github.com/Iniobongcodex2/rawabi-frontend"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Frontend →
+            </a>
+          </article>
+
+          <!-- ALPHA CLOUD CONTACT CENTER -->
+
+          <article class="project">
+            <h3>ALPHA Cloud Contact Center</h3>
+
+            <p>
+              Cloud-based business communication concept
+              focused on customer engagement and contact
+              center operations.
+            </p>
+
+            <a
+              href="https://github.com/Iniobongcodex2/alpha-cloud-contact-center"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub →
+            </a>
+          </article>
+
+          <!-- ALPHA FASHION -->
+
+          <article class="project">
+            <h3>ALPHA Fashion</h3>
+
+            <p>
+              A fashion-focused software project.
+            </p>
+
+            <a
+              href="https://github.com/Iniobongcodex2/alpha-fashion"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub →
+            </a>
+          </article>
+
+          <!-- ALPHA QUICK CHALLENGE -->
+
+          <article class="project">
+            <h3>ALPHA Quick Challenge</h3>
+
+            <p>
+              A browser-based brain puzzle game designed
+              to deliver quick and engaging challenges.
+            </p>
+
+            <a
+              href="https://github.com/Iniobongcodex2/alpha-quick-challenge"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub →
+            </a>
+          </article>
+
+          <!-- ALPHA QUEST -->
+
+          <article class="project">
+            <h3>ALPHA QUEST</h3>
+
+            <p>
+              An educational adventure game for primary
+              school children, built with Python, FastAPI
+              and JavaScript.
+            </p>
+
+            <a
+              href="https://github.com/Iniobongcodex2/alpha-quest"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub →
+            </a>
+          </article>
+
+          <!-- BEARILLY EDUCATIONAL COMPETITION -->
+
+          <article class="project">
+            <h3>BEARILLY Educational Competition</h3>
+
+            <p>
+              A collaborative educational competition platform
+              built with Django, Django REST Framework and React.
+              Backend features include student authentication,
+              registration, examinations, results, video submissions,
+              judging and administration.
+            </p>
+
+            <a
+              href="https://github.com/arinze-001/Bearily-Educational-Competition-Website"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub →
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact" class="contact">
+      <div class="container">
+
+        <h2 class="section-title">
+          Let's <span>Connect</span>
+        </h2>
+
+        <p>
+          Interested in working together or discussing
+          a software project?
+        </p>
+
+        <div class="contact-details">
+
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:eyibioprosper71@gmail.com">
+              eyibioprosper71@gmail.com
+            </a>
+          </p>
+
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+971502557843">
+              +971 50 255 7843
+            </a>
+          </p>
+
+        </div>
+
+        <div class="buttons">
+
+          <a
+            class="btn"
+            href="mailto:eyibioprosper71@gmail.com"
+          >
+            Email Me
+          </a>
+
+          <a
+            class="btn secondary"
+            href="tel:+971502557843"
+          >
+            Call Me
+          </a>
+
+          <a
+            class="btn secondary"
+            href="https://github.com/Iniobongcodex2"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub Profile
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 Iniobong Eyibio. Built with HTML and CSS.
+  </footer>
 
 </body>
 </html>

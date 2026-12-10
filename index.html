@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Iniobong Eyibio - Independent Software Developer specializing in Python, Django, FastAPI, React and JavaScript.">
   <title>Iniobong Eyibio | Software Developer</title>
+
   <style>
     :root {
       --navy: #0A1E3D;
@@ -17,9 +18,15 @@
       --card: #102746;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: Arial, sans-serif;
@@ -28,7 +35,10 @@
       line-height: 1.7;
     }
 
-    a { color: inherit; text-decoration: none; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
     .container {
       width: min(1100px, 90%);
@@ -64,7 +74,10 @@
       flex-wrap: wrap;
     }
 
-    nav a:hover, .project a:hover { color: var(--gold); }
+    nav a:hover,
+    .project a:hover {
+      color: var(--gold);
+    }
 
     .hero {
       padding: 115px 0 100px;
@@ -85,7 +98,9 @@
       margin: 20px 0;
     }
 
-    h1 span { color: var(--gold); }
+    h1 span {
+      color: var(--gold);
+    }
 
     .hero p {
       max-width: 680px;
@@ -115,14 +130,18 @@
       color: var(--gold);
     }
 
-    section { padding: 75px 0; }
+    section {
+      padding: 75px 0;
+    }
 
     .section-title {
       font-size: 32px;
       margin-bottom: 12px;
     }
 
-    .section-title span { color: var(--gold); }
+    .section-title span {
+      color: var(--gold);
+    }
 
     .section-intro {
       color: var(--muted);
@@ -144,7 +163,7 @@
     .skill {
       padding: 9px 16px;
       background: var(--card);
-      border: 1px solid rgba(201,168,76,.25);
+      border: 1px solid rgba(201, 168, 76, .25);
       border-radius: 5px;
       color: #e8edf5;
     }
@@ -157,7 +176,7 @@
 
     .project {
       background: var(--card);
-      border: 1px solid rgba(201,168,76,.2);
+      border: 1px solid rgba(201, 168, 76, .2);
       border-radius: 9px;
       padding: 25px;
       display: flex;
@@ -201,18 +220,30 @@
     }
 
     @media (max-width: 600px) {
-      nav { padding: 15px 0; align-items: flex-start; flex-direction: column; }
-      nav ul { gap: 14px; }
-      .hero { padding: 75px 0; }
+      nav {
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav ul {
+        gap: 14px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
     }
   </style>
 </head>
+
 <body>
 
 <header>
   <div class="container">
     <nav>
       <a class="logo" href="#">IE.</a>
+
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -224,15 +255,23 @@
 </header>
 
 <main>
+
+  <!-- HERO SECTION -->
   <section class="hero">
     <div class="container">
       <div class="eyebrow">Independent Software Developer</div>
-      <h1>Building the future.<br>Engineering <span>solutions.</span></h1>
+
+      <h1>
+        Building the future.<br>
+        Engineering <span>solutions.</span>
+      </h1>
+
       <p>
         I'm Iniobong Eyibio, a software developer focused on building
         practical web applications, backend systems, REST APIs and
         technology solutions that solve real-world problems.
       </p>
+
       <div class="buttons">
         <a class="btn" href="#projects">Explore My Projects</a>
         <a class="btn secondary" href="#contact">Contact Me</a>
@@ -240,9 +279,11 @@
     </div>
   </section>
 
+  <!-- ABOUT SECTION -->
   <section id="about">
     <div class="container">
       <h2 class="section-title">About <span>Me</span></h2>
+
       <p class="about">
         I develop software solutions across backend and frontend
         technologies. My project experience includes business
@@ -254,10 +295,15 @@
     </div>
   </section>
 
+  <!-- SKILLS SECTION -->
   <section id="skills">
     <div class="container">
       <h2 class="section-title">Technical <span>Skills</span></h2>
-      <p class="section-intro">Technologies and tools I work with.</p>
+
+      <p class="section-intro">
+        Technologies and tools I work with.
+      </p>
+
       <div class="skills">
         <span class="skill">Python</span>
         <span class="skill">JavaScript</span>
@@ -275,69 +321,135 @@
     </div>
   </section>
 
+  <!-- PROJECTS SECTION -->
   <section id="projects">
     <div class="container">
       <h2 class="section-title">Featured <span>Projects</span></h2>
+
       <p class="section-intro">
         A selection of software projects and applications.
       </p>
 
       <div class="projects">
+
         <article class="project">
           <h3>ALPHA HSE Risk</h3>
-          <p>Mobile web application for workplace HSE risk assessment and safety management.</p>
-          <a href="https://github.com/Iniobongcodex2/alpha-hse-risk-web" target="_blank" rel="noopener">View on GitHub →</a>
+          <p>
+            Mobile web application for workplace HSE risk assessment
+            and safety management.
+          </p>
+          <a href="https://github.com/Iniobongcodex2/alpha-hse-risk-web"
+             target="_blank" rel="noopener">
+            View on GitHub →
+          </a>
         </article>
 
         <article class="project">
           <h3>RAWABI GATE</h3>
-          <p>Business platform with backend and frontend components for business management and customer support.</p>
-          <a href="https://github.com/Iniobongcodex2/rawabi-backend" target="_blank" rel="noopener">Backend →</a>
-          <a href="https://github.com/Iniobongcodex2/rawabi-frontend" target="_blank" rel="noopener">Frontend →</a>
+          <p>
+            Business platform with backend and frontend components
+            for business management and customer support.
+          </p>
+          <a href="https://github.com/Iniobongcodex2/rawabi-backend"
+             target="_blank" rel="noopener">
+            Backend →
+          </a>
+          <a href="https://github.com/Iniobongcodex2/rawabi-frontend"
+             target="_blank" rel="noopener">
+            Frontend →
+          </a>
         </article>
 
         <article class="project">
           <h3>ALPHA Cloud Contact Center</h3>
-          <p>Cloud-based business communication concept focused on customer engagement and contact center operations.</p>
-          <a href="https://github.com/Iniobongcodex2/alpha-cloud-contact-center" target="_blank" rel="noopener">View on GitHub →</a>
+          <p>
+            Cloud-based business communication concept focused
+            on customer engagement and contact center operations.
+          </p>
+          <a href="https://github.com/Iniobongcodex2/alpha-cloud-contact-center"
+             target="_blank" rel="noopener">
+            View on GitHub →
+          </a>
         </article>
 
         <article class="project">
           <h3>ALPHA Fashion</h3>
-          <p>A fashion-focused software project.</p>
-          <a href="https://github.com/Iniobongcodex2/alpha-fashion" target="_blank" rel="noopener">View on GitHub →</a>
+          <p>
+            A fashion-focused software project.
+          </p>
+          <a href="https://github.com/Iniobongcodex2/alpha-fashion"
+             target="_blank" rel="noopener">
+            View on GitHub →
+          </a>
         </article>
 
         <article class="project">
           <h3>ALPHA Quick Challenge</h3>
-          <p>A browser-based brain puzzle game designed to deliver quick and engaging challenges.</p>
-          <a href="https://github.com/Iniobongcodex2/alpha-quick-challenge" target="_blank" rel="noopener">View on GitHub →</a>
+          <p>
+            A browser-based brain puzzle game designed to deliver
+            quick and engaging challenges.
+          </p>
+          <a href="https://github.com/Iniobongcodex2/alpha-quick-challenge"
+             target="_blank" rel="noopener">
+            View on GitHub →
+          </a>
         </article>
 
         <article class="project">
           <h3>ALPHA QUEST</h3>
-          <p>An educational adventure game for primary school children, built with Python, FastAPI and JavaScript.</p>
-          <a href="https://github.com/Iniobongcodex2/alpha-quest" target="_blank" rel="noopener">View on GitHub →</a>
+          <p>
+            An educational adventure game for primary school children,
+            built with Python, FastAPI and JavaScript.
+          </p>
+          <a href="https://github.com/Iniobongcodex2/alpha-quest"
+             target="_blank" rel="noopener">
+            View on GitHub →
+          </a>
         </article>
-          <article class="project-card">
+
+        <!-- BEARILLY PROJECT -->
+        <article class="project">
           <h3>BEARILLY Educational Competition</h3>
-          <p>A collaborative educational competition platform built with Django, Django REST Framework and React. Backend features include student authentication, registration, examinations, results, video submissions, judging and administration.</p>
-          <a href="https://github.com/arinze-001/Bearily-Educational-Competition-Website" target="_blank" rel="noopener">View on GitHub →</a>
+          <p>
+            A collaborative educational competition platform built
+            with Django, Django REST Framework and React. Backend
+            features include student authentication, registration,
+            examinations, results, video submissions, judging and
+            administration.
+          </p>
+          <a href="https://github.com/arinze-001/Bearily-Educational-Competition-Website"
+             target="_blank" rel="noopener">
+            View on GitHub →
+          </a>
         </article>
+
       </div>
     </div>
   </section>
 
+  <!-- CONTACT SECTION -->
   <section id="contact" class="contact">
     <div class="container">
       <h2 class="section-title">Let's <span>Connect</span></h2>
-      <p>Interested in working together or discussing a software project?</p>
+
+      <p>
+        Interested in working together or discussing a software project?
+      </p>
+
       <div class="buttons" style="justify-content:center">
-        <a class="btn" href="mailto:eyibioprosper71@gmail.com">Email Me</a>
-        <a class="btn secondary" href="https://github.com/Iniobongcodex2" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="btn" href="mailto:eyibioprosper71@gmail.com">
+          Email Me
+        </a>
+
+        <a class="btn secondary"
+           href="https://github.com/Iniobongcodex2"
+           target="_blank" rel="noopener">
+          GitHub Profile
+        </a>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer>

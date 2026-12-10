@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Iniobong Eyibio - Independent Software Developer specializing in Python, Django, FastAPI, React and JavaScript.">
+  <title>Iniobong Eyibio | Software Developer</title>
+  <style>
+    :root {
+      --navy: #0A1E3D;
+      --blue: #1A4B8C;
+      --gold: #C9A84C;
+      --white: #ffffff;
+      --muted: #aebbd0;
+      --background: #071629;
+      --card: #102746;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--background);
+      color: var(--white);
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(10, 30, 61, .96);
+      border-bottom: 1px solid rgba(201, 168, 76, .25);
+    }
+
+    nav {
+      min-height: 72px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    nav a:hover, .project a:hover { color: var(--gold); }
+
+    .hero {
+      padding: 115px 0 100px;
+      background: linear-gradient(130deg, #0A1E3D, #102f57 70%, #071629);
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      letter-spacing: 3px;
+      font-size: 13px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    h1 span { color: var(--gold); }
+
+    .hero p {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      margin-top: 32px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 23px;
+      border-radius: 5px;
+      font-weight: bold;
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+    }
+
+    section { padding: 75px 0; }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section-title span { color: var(--gold); }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    .about {
+      max-width: 800px;
+      color: var(--muted);
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .skill {
+      padding: 9px 16px;
+      background: var(--card);
+      border: 1px solid rgba(201,168,76,.25);
+      border-radius: 5px;
+      color: #e8edf5;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .project {
+      background: var(--card);
+      border: 1px solid rgba(201,168,76,.2);
+      border-radius: 9px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      min-height: 255px;
+    }
+
+    .project h3 {
+      color: var(--gold);
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .project p {
+      color: var(--muted);
+      flex: 1;
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 20px;
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    .contact {
+      background: var(--navy);
+      text-align: center;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin: 12px 0 25px;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 15px 0; align-items: flex-start; flex-direction: column; }
+      nav ul { gap: 14px; }
+      .hero { padding: 75px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#">IE.</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">Independent Software Developer</div>
+      <h1>Building the future.<br>Engineering <span>solutions.</span></h1>
+      <p>
+        I'm Iniobong Eyibio, a software developer focused on building
+        practical web applications, backend systems, REST APIs and
+        technology solutions that solve real-world problems.
+      </p>
+      <div class="buttons">
+        <a class="btn" href="#projects">Explore My Projects</a>
+        <a class="btn secondary" href="#contact">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <p class="about">
+        I develop software solutions across backend and frontend
+        technologies. My project experience includes business
+        applications, HSE risk management, educational platforms,
+        communication tools and interactive applications.
+        I enjoy learning, solving technical challenges and turning
+        ideas into working software.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <p class="section-intro">Technologies and tools I work with.</p>
+      <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">React</span>
+        <span class="skill">Django</span>
+        <span class="skill">Django REST Framework</span>
+        <span class="skill">FastAPI</span>
+        <span class="skill">HTML5</span>
+        <span class="skill">CSS3</span>
+        <span class="skill">SQLite</span>
+        <span class="skill">REST APIs</span>
+        <span class="skill">JWT Authentication</span>
+        <span class="skill">Git & GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+      <p class="section-intro">
+        A selection of software projects and applications.
+      </p>
+
+      <div class="projects">
+        <article class="project">
+          <h3>ALPHA HSE Risk</h3>
+          <p>Mobile web application for workplace HSE risk assessment and safety management.</p>
+          <a href="https://github.com/Iniobongcodex2/alpha-hse-risk-web" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+
+        <article class="project">
+          <h3>RAWABI GATE</h3>
+          <p>Business platform with backend and frontend components for business management and customer support.</p>
+          <a href="https://github.com/Iniobongcodex2/rawabi-backend" target="_blank" rel="noopener">Backend →</a>
+          <a href="https://github.com/Iniobongcodex2/rawabi-frontend" target="_blank" rel="noopener">Frontend →</a>
+        </article>
+
+        <article class="project">
+          <h3>ALPHA Cloud Contact Center</h3>
+          <p>Cloud-based business communication concept focused on customer engagement and contact center operations.</p>
+          <a href="https://github.com/Iniobongcodex2/alpha-cloud-contact-center" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+
+        <article class="project">
+          <h3>ALPHA Fashion</h3>
+          <p>A fashion-focused software project.</p>
+          <a href="https://github.com/Iniobongcodex2/alpha-fashion" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+
+        <article class="project">
+          <h3>ALPHA Quick Challenge</h3>
+          <p>A browser-based brain puzzle game designed to deliver quick and engaging challenges.</p>
+          <a href="https://github.com/Iniobongcodex2/alpha-quick-challenge" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+
+        <article class="project">
+          <h3>ALPHA QUEST</h3>
+          <p>An educational adventure game for primary school children, built with Python, FastAPI and JavaScript.</p>
+          <a href="https://github.com/Iniobongcodex2/alpha-quest" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Let's <span>Connect</span></h2>
+      <p>Interested in working together or discussing a software project?</p>
+      <div class="buttons" style="justify-content:center">
+        <a class="btn" href="mailto:eyibioprosper71@gmail.com">Email Me</a>
+        <a class="btn secondary" href="https://github.com/Iniobongcodex2" target="_blank" rel="noopener">GitHub Profile</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Iniobong Eyibio. Built with HTML and CSS.
+</footer>
+
+</body>
+</html>
